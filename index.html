@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>xudojjjnik — музыка, концерты, мерч</title>
+<meta name="description" content="Официальный сайт xudojjjnik: новые релизы, концерты, мерч и букинг.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="xudojjjnik — музыка, концерты, мерч">
+<meta property="og:description" content="Новый альбом «Ночные окна», концерты по России и ближайший релиз. Слушай и подписывайся.">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07050f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎨%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#07050f;--bg2:#0e0a1c;--line:#2a2243;--text:#ece8f7;--mute:#9a92b4;
+  --pink:#ff2e93;--cyan:#27e8d8;--violet:#7a4dff;
+  --grad:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan));
+  --d:'Unbounded','Arial Black',sans-serif;--b:'Manrope',system-ui,sans-serif;
+  color-scheme:dark;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--b);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+img,svg{max-width:100%}
+section{padding:clamp(80px,14vw,170px) 0}
+.w{width:min(1120px,100% - 40px);margin:0 auto}
+h2{font:700 clamp(30px,6vw,60px)/1.05 var(--d);margin:0 0 .6em;letter-spacing:-.02em}
+h3{font:500 18px/1.3 var(--d);margin:0 0 6px}
+p{margin:0 0 1em}
+.mute{color:var(--mute)}
+.btn{display:inline-block;padding:15px 30px;border-radius:99px;font:700 15px var(--b);border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 40px -8px var(--pink)}
+.btn.s{padding:10px 20px;font-size:14px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;padding:calc(14px + env(safe-area-inset-top,0px)) 0 14px;background:rgba(7,5,15,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(42,34,67,.6)}
+nav .w{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font:700 16px var(--d)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--mute)}
+nav ul a:hover{color:var(--text)}
+@media(max-width:820px){nav ul{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 0 80px}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:60vmax;height:60vmax;background:var(--violet);left:-20vmax;top:-20vmax}
+.b2{width:44vmax;height:44vmax;background:var(--pink);right:-14vmax;bottom:-18vmax;animation-delay:-6s;opacity:.4}
+.b3{width:30vmax;height:30vmax;background:var(--cyan);right:20%;top:-12vmax;animation-delay:-11s;opacity:.25}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,transparent 30%,var(--bg) 95%);pointer-events:none}
+.hero .w{position:relative;z-index:2}
+.name{font:700 clamp(40px,13.2vw,176px)/.95 var(--d);letter-spacing:-.04em;margin:0 0 .3em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:sheen 8s linear infinite;filter:drop-shadow(0 0 40px rgba(255,46,147,.35));overflow-wrap:anywhere}
+@keyframes sheen{to{background-position:-200% 0}}
+.tag{font-size:clamp(18px,2.4vw,26px);max-width:560px;color:var(--mute);margin-bottom:2em}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+
+/* about */
+.about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,90px);align-items:center}
+.photo{aspect-ratio:4/5;border-radius:28px;background:radial-gradient(circle at 30% 25%,rgba(39,232,216,.5),transparent 45%),radial-gradient(circle at 75% 80%,rgba(255,46,147,.6),transparent 50%),linear-gradient(160deg,#1a1233,#0b0818);border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}
+.photo svg{width:46%;opacity:.8}
+.photo span{position:absolute;bottom:16px;left:20px;font-size:13px;color:var(--mute)}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.soc a{padding:9px 18px;border:1px solid var(--line);border-radius:99px;font-size:14px;transition:.2s}
+.soc a:hover{border-color:var(--cyan);color:var(--cyan)}
+@media(max-width:760px){.about{grid-template-columns:1fr}.photo{max-width:380px}}
+
+/* music */
+.music{background:var(--bg2)}
+.player{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.02);margin-bottom:50px}
+.pl-cover{width:76px;height:76px;border-radius:14px}
+.bar{height:5px;border-radius:5px;background:var(--line);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--grad)}
+.play{width:60px;height:60px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 0 30px -4px var(--pink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{border:1px solid var(--line);border-radius:22px;padding:14px 14px 20px;background:rgba(255,255,255,.015);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--violet)}
+.cover{aspect-ratio:1;border-radius:14px;margin-bottom:16px;display:flex;align-items:flex-end;padding:14px;font:700 13px var(--d);color:rgba(255,255,255,.9)}
+.links{display:flex;gap:14px;font-size:13px;color:var(--mute);margin-top:10px}
+.links a:hover{color:var(--cyan)}
+.soon{margin-top:50px;padding:clamp(24px,5vw,50px);border-radius:28px;background:linear-gradient(120deg,rgba(255,46,147,.16),rgba(122,77,255,.14) 50%,rgba(39,232,216,.12));border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center}
+.cd{display:flex;gap:clamp(12px,3vw,28px)}
+.cd div{text-align:center;min-width:56px}
+.cd b{display:block;font:700 clamp(28px,6vw,52px)/1 var(--d)}
+.cd small{color:var(--mute);font-size:13px}
+
+/* concerts */
+.row{display:grid;grid-template-columns:110px 1fr auto;gap:24px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.date{font:700 28px/1 var(--d)}.date small{display:block;font:500 13px var(--b);color:var(--mute);margin-top:6px}
+.row.past{opacity:.5}
+.sub{margin:70px 0 10px;font:500 20px var(--d);color:var(--mute)}
+@media(max-width:620px){.row{grid-template-columns:80px 1fr;gap:14px}.row .btn{grid-column:1/-1;justify-self:start}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:150px;gap:14px}
+.g{border-radius:18px;border:1px solid var(--line);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px;font-size:13px;color:rgba(255,255,255,.85);transition:transform .25s}
+.g:hover{transform:scale(1.02)}
+.g.v::before{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:34px;background:rgba(0,0,0,.25)}
+.g.t{grid-row:span 2}.g.l{grid-column:span 2}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:130px}}
+
+/* merch */
+.merch{background:var(--bg2)}
+.mc .cover{align-items:center;justify-content:center}
+.price{font-weight:700;margin:4px 0 14px}
+
+/* forms */
+.sub-box{text-align:center;max-width:720px;margin:0 auto}
+form{display:grid;gap:14px}
+.inline{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+input,textarea,select{width:100%;font:400 16px var(--b);color:var(--text);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:15px 18px}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);outline:none}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--pink)}
+.inline input{flex:1 1 260px;width:auto}
+.err{color:var(--pink);font-size:14px;min-height:1.4em;text-align:left}
+.ok{color:var(--cyan);font-size:15px;min-height:1.4em}
+.sw{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+.sw label{border:1px solid var(--line);border-radius:99px;padding:8px 18px;cursor:pointer;font-size:14px;color:var(--mute)}
+.sw input{position:absolute;opacity:0;width:0}
+.sw label:has(input:checked){border-color:var(--cyan);color:var(--cyan)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px)}
+.book .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kit{display:grid;gap:12px;margin-top:24px}
+.kit a{display:flex;justify-content:space-between;padding:16px 20px;border:1px solid var(--line);border-radius:16px;transition:.2s}
+.kit a:hover{border-color:var(--pink)}
+@media(max-width:820px){.book,.book .two{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:50px 0 60px}
+footer .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .soc{margin:0}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;background:var(--text);color:var(--bg);padding:12px 22px;border-radius:99px;font-size:14px;font-weight:700;transition:.3s;z-index:40;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="#top">xudojjjnik</a>
+<ul><li><a href="#about">Обо мне</a></li><li><a href="#music">Музыка</a></li><li><a href="#tour">Концерты</a></li><li><a href="#media">Галерея</a></li><li><a href="#merch">Мерч</a></li><li><a href="#contact">Букинг</a></li></ul>
+<a class="btn s p" href="#subscribe">Подписаться</a></div></nav>
+
+<header class="hero" id="top">
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="w">
+<h1 class="name">xudojjjnik</h1>
+<p class="tag">Тёмный синти-поп для ночных окон, пустых трамваев и поздних сообщений.</p>
+<div class="cta"><a class="btn p" href="#music">Слушать</a><a class="btn" href="#tour">Концерты</a></div>
+</div></header>
+
+<section id="about"><div class="w about">
+<div class="photo rv"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="2"><circle cx="50" cy="36" r="16"/><path d="M18 90c4-26 20-34 32-34s28 8 32 34"/></svg><span>Здесь будет фото</span></div>
+<div class="rv"><h2>Обо мне</h2>
+<p>Пишу музыку в маленькой студии на кухне. Начинал с битов для друзей, а потом голос неожиданно стал главным инструментом. В треках — аналоговые синтезаторы, шум города и честные тексты о том, о чём обычно молчат.</p>
+<p class="mute">Два EP, один альбом и больше полумиллиона прослушиваний. Играю вживую с группой из трёх человек.</p>
+<div class="soc"><a href="#">Telegram</a><a href="#">VK</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Spotify</a></div></div>
+</div></section>
+
+<section class="music" id="music"><div class="w">
+<h2 class="rv">Музыка</h2>
+<!-- Для реального плеера замените блок .player на iframe-код Spotify / VK / Яндекс Музыки -->
+<div class="player rv">
+<div class="pl-cover" style="background:linear-gradient(135deg,#ff2e93,#7a4dff)"></div>
+<div><h3 id="pt">Ночные окна</h3><span class="mute" style="font-size:14px">xudojjjnik · 3:42</span><div class="bar"><i id="pb"></i></div></div>
+<button class="play" id="pp" aria-label="Играть">▶</button></div>
+
+<div class="cards">
+<article class="card rv"><div class="cover" style="background:linear-gradient(140deg,#ff2e93,#2b0a4a)">Ночные окна</div><h3>Ночные окна</h3><span class="mute">Альбом · 2026</span><div class="links"><a href="#">Spotify</a><a href="#">VK</a><a href="#">Яндекс</a></div></article>
+<article class="card rv"><div class="cover" style="background:linear-gradient(140deg,#27e8d8,#1a1233)">Пустой трамвай</div><h3>Пустой трамвай</h3><span class="mute">Сингл · 2026</span><div class="links"><a href="#">Spotify</a><a href="#">VK</a><a href="#">Яндекс</a></div></article>
+<article class="card rv"><div class="cover" style="background:linear-gradient(140deg,#7a4dff,#0b0818)">Неон и пыль</div><h3>Неон и пыль</h3><span class="mute">EP · 2025</span><div class="links"><a href="#">Spotify</a><a href="#">VK</a><a href="#">Яндекс</a></div></article>
+<article class="card rv"><div class="cover" style="background:linear-gradient(140deg,#ff8a2e,#ff2e93 60%,#2b0a4a)">Сорок вторая</div><h3>Сорок вторая</h3><span class="mute">Сингл · 2025</span><div class="links"><a href="#">Spotify</a><a href="#">VK</a><a href="#">Яндекс</a></div></article>
+</div>
+
+<div class="soon rv"><div><h3>Скоро: «Тихий режим»</h3><span class="mute">Новый сингл выйдет на всех площадках</span></div>
+<div class="cd" id="cd" role="timer" aria-label="Обратный отсчёт до релиза"><div><b>--</b><small>дней</small></div><div><b>--</b><small>часов</small></div><div><b>--</b><small>минут</small></div><div><b>--</b><small>секунд</small></div></div></div>
+</div></section>
+
+<section id="tour"><div class="w">
+<h2 class="rv">Концерты</h2>
+<div class="rv">
+<div class="row"><div class="date">12.12<small>2026</small></div><div><h3>Москва</h3><span class="mute">Клуб «Гараж», 20:00</span></div><a class="btn s p" href="#">Билеты</a></div>
+<div class="row"><div class="date">19.12<small>2026</small></div><div><h3>Санкт-Петербург</h3><span class="mute">Клуб «Маяк», 19:00</span></div><a class="btn s p" href="#">Билеты</a></div>
+<div class="row"><div class="date">24.01<small>2027</small></div><div><h3>Казань</h3><span class="mute">Бар «Лофт 17», 20:00</span></div><a class="btn s p" href="#">Билеты</a></div>
+<div class="row"><div class="date">14.02<small>2027</small></div><div><h3>Екатеринбург</h3><span class="mute">Клуб «Подвал», 20:00</span></div><a class="btn s p" href="#">Билеты</a></div>
+</div>
+<p class="sub rv">Прошедшие</p>
+<div class="rv">
+<div class="row past"><div class="date">03.10<small>2026</small></div><div><h3>Нижний Новгород</h3><span class="mute">Клуб «Рокот»</span></div><span class="mute">Аншлаг</span></div>
+<div class="row past"><div class="date">12.09<small>2026</small></div><div><h3>Новосибирск</h3><span class="mute">Клуб «Заря»</span></div><span class="mute">Аншлаг</span></div>
+<div class="row past"><div class="date">28.08<small>2026</small></div><div><h3>Краснодар</h3><span class="mute">Open air «Берег»</span></div><span class="mute">Фестиваль</span></div>
+</div></div></section>
+
+<section class="music" id="media"><div class="w">
+<h2 class="rv">Видео и галерея</h2>
+<div class="gal rv">
+<div class="g v l" style="background:linear-gradient(120deg,#2b0a4a,#ff2e93)">Живое выступление, Москва</div>
+<div class="g t" style="background:linear-gradient(180deg,#1a1233,#27e8d8)">Саундчек</div>
+<div class="g" style="background:linear-gradient(140deg,#7a4dff,#0b0818)">Зал</div>
+<div class="g v" style="background:linear-gradient(140deg,#ff8a2e,#7a4dff)">Клип «Трамвай»</div>
+<div class="g" style="background:linear-gradient(140deg,#27e8d8,#2b0a4a)">Гримёрка</div>
+<div class="g l" style="background:linear-gradient(100deg,#ff2e93,#1a1233 60%,#27e8d8)">Фестиваль «Берег»</div>
+<div class="g t" style="background:linear-gradient(200deg,#7a4dff,#ff2e93)">Backstage</div>
+<div class="g v" style="background:linear-gradient(140deg,#0b0818,#ff2e93)">Студия, процесс</div>
+</div></div></section>
+
+<section class="merch" id="merch"><div class="w">
+<h2 class="rv">Мерч</h2>
+<div class="cards">
+<article class="card mc rv"><div class="cover" style="background:linear-gradient(140deg,#1a1233,#7a4dff)"><svg width="90" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="2.5"><path d="M30 18l-22 14 10 18 10-5v42h46V45l10 5 10-18-22-14c-3 8-10 12-18 12s-15-4-18-12z"/></svg></div><h3>Худи «Ночные окна»</h3><div class="price">5 900 ₽</div><a class="btn s" href="#">В магазин</a></article>
+<article class="card mc rv"><div class="cover" style="background:linear-gradient(140deg,#ff2e93,#1a1233)"><svg width="90" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="2.5"><path d="M30 18l-22 14 10 18 10-5v42h46V45l10 5 10-18-22-14c-3 8-10 12-18 12s-15-4-18-12z"/></svg></div><h3>Футболка с логотипом</h3><div class="price">2 500 ₽</div><a class="btn s" href="#">В магазин</a></article>
+<article class="card mc rv"><div class="cover" style="background:linear-gradient(140deg,#27e8d8,#0b0818)"><svg width="90" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="12"/></svg></div><h3>Винил, лимитированный тираж</h3><div class="price">4 200 ₽</div><a class="btn s" href="#">В магазин</a></article>
+</div></div></section>
+
+<section id="subscribe"><div class="w sub-box rv">
+<h2>Не пропусти релиз</h2>
+<p class="mute">Расскажу о новых треках и концертах первым. Без спама, только по делу.</p>
+<form id="sf" novalidate>
+<div class="sw"><label><input type="radio" name="ch" value="email" checked>Email</label><label><input type="radio" name="ch" value="tg">Telegram</label></div>
+<div class="inline"><input id="sv" name="v" type="text" placeholder="you@mail.ru" autocomplete="email" aria-label="Контакт для подписки"><button class="btn p" type="submit">Подписаться</button></div>
+<div class="err" id="se" role="alert"></div><div class="ok" id="so"></div>
+</form></div></section>
+
+<section class="music" id="contact"><div class="w book">
+<div class="rv"><h2>Букинг</h2><p class="mute">Для организаторов, клубов и фестивалей. Отвечаю в течение двух рабочих дней.</p>
+<div class="kit"><a href="#" data-dl>Скачать райдер (PDF)<span class="mute">2 МБ</span></a><a href="#" data-dl>Пресс-фото (ZIP)<span class="mute">48 МБ</span></a><a href="#" data-dl>Пресс-кит (PDF)<span class="mute">6 МБ</span></a></div></div>
+<form id="bf" class="rv" novalidate>
+<div class="two"><div><input name="n" placeholder="Имя" aria-label="Имя"></div><div><input name="e" type="email" placeholder="Email" aria-label="Email"></div></div>
+<div class="two"><input name="c" placeholder="Город" aria-label="Город"><input name="d" type="date" aria-label="Дата"></div>
+<textarea name="m" rows="4" placeholder="Расскажите о площадке и формате" aria-label="Сообщение"></textarea>
+<div class="err" id="be" role="alert"></div>
+<button class="btn p" type="submit">Отправить запрос</button><div class="ok" id="bo"></div>
+</form></div></section>
+
+<footer><div class="w"><span class="logo">xudojjjnik</span>
+<div class="soc"><a href="#">Telegram</a><a href="#">VK</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Spotify</a></div>
+<span class="mute" style="font-size:14px">© 2026 xudojjjnik. Все права защищены.</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2600)};
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+// countdown: 12 дней от первого открытия страницы
+const target=Date.now()+12*864e5+5*36e5;
+const cd=[...document.querySelectorAll('#cd b')];
+function tick(){let d=Math.max(0,target-Date.now());
+ const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+ cd.forEach((b,i)=>b.textContent=String(v[i]).padStart(2,'0'))}
+tick();setInterval(tick,1000);
+
+// demo player
+let playing=false,pos=0,iv;
+$('#pp').onclick=()=>{playing=!playing;$('#pp').textContent=playing?'❚❚':'▶';$('#pp').setAttribute('aria-label',playing?'Пауза':'Играть');
+ clearInterval(iv);if(playing)iv=setInterval(()=>{pos=(pos+.45)%100;$('#pb').style.width=pos+'%'},200)};
+
+// subscribe
+const sv=$('#sv');
+document.querySelectorAll('#sf [name=ch]').forEach(r=>r.onchange=()=>{const m=r.value==='email';sv.placeholder=m?'you@mail.ru':'@username';sv.autocomplete=m?'email':'off';$('#se').textContent=''});
+$('#sf').onsubmit=e=>{e.preventDefault();$('#so').textContent='';
+ const mode=document.querySelector('#sf [name=ch]:checked').value,v=sv.value.trim();
+ const ok=mode==='email'?/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v):/^@?[A-Za-z][A-Za-z0-9_]{4,31}$/.test(v);
+ sv.setAttribute('aria-invalid',!ok);
+ if(!ok){$('#se').textContent=mode==='email'?'Введите email в формате name@mail.ru':'Введите ник Telegram: от 5 символов, латиница, цифры и «_»';return}
+ $('#se').textContent='';$('#so').textContent='Готово! Напишу, когда выйдет новый трек.';sv.value=''};
+
+// booking
+$('#bf').onsubmit=e=>{e.preventDefault();const f=e.target,er=$('#be');$('#bo').textContent='';
+ const bad=[];['n','e','m'].forEach(k=>{const el=f[k];let ok=el.value.trim().length>0;
+  if(k==='e')ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim());
+  if(k==='m')ok=el.value.trim().length>=10;
+  el.setAttribute('aria-invalid',!ok);if(!ok)bad.push(k)});
+ if(bad.length){er.textContent='Заполните имя, корректный email и сообщение (от 10 символов).';return}
+ er.textContent='';$('#bo').textContent='Запрос отправлен. Отвечу в течение двух рабочих дней.';f.reset()};
+
+document.querySelectorAll('[data-dl]').forEach(a=>a.onclick=e=>{e.preventDefault();toast('Файл появится после загрузки на сайт')});
+</script>
+</body>
+</html>
